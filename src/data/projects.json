@@ -1,5 +1,40 @@
 [
     {
+        "id": "13",
+        "order": 14,
+        "startDate": "2026-11-01",
+        "endDate": "2026-11-30",
+        "location": "Remote",
+        "technologies": [
+            "Astro",
+            "Cal.com",
+            "Cloudflare",
+            "SEO",
+            "i18n"
+        ],
+        "link": "https://ohlala-idioma.com/",
+        "name": {
+            "fr": "Ohlala idioma!",
+            "en": "Ohlala idioma!",
+            "es": "Ohlala idioma!"
+        },
+        "role": {
+            "fr": "Développeur Fullstack Freelance",
+            "en": "Fullstack Developer Freelance",
+            "es": "Desarrollador Fullstack Freelance"
+        },
+        "company": {
+            "fr": "Ohlala idioma!",
+            "en": "Ohlala idioma!",
+            "es": "Ohlala idioma!"
+        },
+        "description": {
+            "fr": "Création du site vitrine d'une professeure de français en ligne, pour présenter ses cours et permettre aux élèves de réserver une classe d'essai gratuite.\n\nWebdesign, logo et identité visuelle, et travail sur les textes du site.\n\nSite trilingue (espagnol, français, anglais) développé avec Astro : présentation de la méthode, packs individuels ou en groupe, avis d'élèves et FAQ.\n\nRéservation en ligne avec Cal.com et contact direct par WhatsApp.\n\nOptimisation SEO : données structurées Schema.org, balises hreflang et métadonnées par langue.",
+            "en": "Built the website of an online French teacher, to present her lessons and let students book a free trial class.\n\nWeb design, logo and visual identity, and work on the site's copy.\n\nTrilingual site (Spanish, French, English) developed with Astro: teaching method, individual and group packages, student reviews and FAQ.\n\nOnline booking with Cal.com and direct contact through WhatsApp.\n\nSEO optimization: Schema.org structured data, hreflang tags and per-language metadata.",
+            "es": "Creación del sitio web de una profesora de francés online, para presentar sus clases y permitir a los alumnos reservar una clase de prueba gratuita.\n\nDiseño web, logo e identidad visual, y trabajo en los textos del sitio.\n\nSitio trilingüe (español, francés, inglés) desarrollado con Astro: método, packs individuales o en grupo, reseñas de alumnos y preguntas frecuentes.\n\nReserva online con Cal.com y contacto directo por WhatsApp.\n\nOptimización SEO: datos estructurados Schema.org, etiquetas hreflang y metadatos por idioma."
+        }
+    },
+    {
         "id": "0",
         "order": 13,
         "startDate": "2026-03-01",

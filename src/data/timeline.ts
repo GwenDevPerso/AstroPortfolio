@@ -13,9 +13,9 @@ export const timeline: TimelineEntry[] = [
         period: '2025 — 2026',
         title: { fr: 'Freelance', en: 'Freelance', es: 'Freelance' },
         summary: {
-            fr: 'Smartbiotic, My jam, Agent IA Web3. MedTech et mobile, cycle complet.',
-            en: 'Smartbiotic, My jam, Web3 AI Agent. MedTech and mobile, full cycle.',
-            es: 'Smartbiotic, My jam, Agente IA Web3. MedTech y móvil, ciclo completo.',
+            fr: 'Ohlala idioma!, Smartbiotic, My jam, Agent IA Web3. MedTech et mobile, cycle complet.',
+            en: 'Ohlala idioma!, Smartbiotic, My jam, Web3 AI Agent. MedTech and mobile, full cycle.',
+            es: 'Ohlala idioma!, Smartbiotic, My jam, Agente IA Web3. MedTech y móvil, ciclo completo.',
         },
     },
     {
