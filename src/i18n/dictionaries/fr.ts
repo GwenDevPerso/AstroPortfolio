@@ -2,6 +2,7 @@
 // and every other locale must provide the exact same keys.
 export const fr = {
     meta: {
+        jobTitle: 'Développeur Fullstack Web & Mobile',
         title: 'Gwenael Bihan — Développeur Fullstack Web & Mobile Freelance',
         description:
             "Développeur Full-Stack freelance avec 5 ans d'expérience. J'aide les startups à concevoir, développer et faire évoluer leurs produits numériques, en particulier dans le Sport et la MedTech.",

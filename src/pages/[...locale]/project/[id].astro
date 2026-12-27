@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { locales, localeParam, localizedPath, useTranslations } from '../../../i18n';
+import { profile } from '../../../data/profile';
 import { formatPeriod, pad } from '../../../lib/format';
 import { getProjects, localizeProject } from '../../../lib/projects';
 
@@ -30,6 +31,14 @@ const paragraphs = project.description
     .filter(Boolean);
 const workUrl = `${localizedPath(lang)}#work`;
 const projectUrl = (id: string) => localizedPath(lang, `project/${id}`);
+const breadcrumb = {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+        { name: profile.name, url: localizedPath(lang) },
+        { name: t.work.label, url: workUrl },
+        { name: project.name, url: projectUrl(project.id) },
+    ].map(({ name, url }, i) => ({ '@type': 'ListItem', position: i + 1, name, item: new URL(url, Astro.site).href })),
+};
 ---
 
 <BaseLayout
@@ -37,6 +46,7 @@ const projectUrl = (id: string) => localizedPath(lang, `project/${id}`);
     path={`project/${project.id}`}
     title={`${project.name} — Gwenael Bihan`}
     description={`${project.role} · ${project.company} · ${period}`}
+    schema={[breadcrumb]}
 >
     <article class="container project">
         <a href={workUrl} class="back">{t.project.back}</a>

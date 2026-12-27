@@ -2,6 +2,7 @@ import type { Dictionary } from './fr';
 
 export const es = {
     meta: {
+        jobTitle: 'Desarrollador Fullstack Web y Móvil',
         title: 'Gwenael Bihan — Desarrollador Fullstack Web y Móvil Freelance',
         description:
             'Desarrollador Full-Stack freelance con 5 años de experiencia. Ayudo a las startups a diseñar, desarrollar y hacer crecer sus productos digitales, especialmente en los sectores Deporte y MedTech.',

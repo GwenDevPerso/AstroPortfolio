@@ -1,8 +1,10 @@
 ---
-import { Font } from 'astro:assets';
+import { Font, getImage } from 'astro:assets';
+import portrait from '../assets/me.jpg';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import { defaultLocale, locales, localizedPath, ogLocales, useTranslations, type Locale } from '../i18n';
+import { profile } from '../data/profile';
 import '../styles/global.css';
 
 interface Props {
@@ -13,15 +15,46 @@ interface Props {
     description?: string;
     /** Set to false for pages that exist in a single locale (e.g. 404). */
     alternates?: boolean;
+    /** Page-specific schema.org nodes, added to the site-wide Person and WebSite. */
+    schema?: object[];
 }
 
-const { lang, path = '', title, description, alternates = true } = Astro.props;
+const { lang, path = '', title, description, alternates = true, schema = [] } = Astro.props;
 const t = useTranslations(lang);
 
 const pageTitle = title ?? t.meta.title;
 const pageDescription = description ?? t.meta.description;
 const absoluteUrl = (l: Locale) => new URL(localizedPath(l, path), Astro.site).href;
 const canonical = absoluteUrl(lang);
+
+const siteUrl = new URL('/', Astro.site).href;
+const personId = `${siteUrl}#person`;
+const image = await getImage({ src: portrait, width: 600, format: 'jpg' });
+const structuredData = {
+    '@context': 'https://schema.org',
+    '@graph': [
+        {
+            '@type': 'Person',
+            '@id': personId,
+            name: profile.name,
+            jobTitle: t.meta.jobTitle,
+            url: siteUrl,
+            image: new URL(image.src, Astro.site).href,
+            sameAs: Object.values(profile.links),
+        },
+        {
+            '@type': 'WebSite',
+            '@id': `${siteUrl}#website`,
+            name: profile.name,
+            url: siteUrl,
+            inLanguage: locales,
+            publisher: { '@id': personId },
+        },
+        ...schema,
+    ],
+};
+// `<` is escaped so that no text can close the script tag.
+const jsonLd = JSON.stringify(structuredData).replaceAll('<', '\\u003c');
 ---
 
 <!doctype html>
@@ -50,6 +83,8 @@ const canonical = absoluteUrl(lang);
         <meta property="og:url" content={canonical} />
         <meta property="og:locale" content={ogLocales[lang]} />
         {locales.filter((l) => l !== lang).map((l) => <meta property="og:locale:alternate" content={ogLocales[l]} />)}
+
+        {alternates && <script is:inline type="application/ld+json" set:html={jsonLd} />}
 
         <Font cssVariable="--font-sans" preload />
         <Font cssVariable="--font-mono" />

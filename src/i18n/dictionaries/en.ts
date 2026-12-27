@@ -2,6 +2,7 @@ import type { Dictionary } from './fr';
 
 export const en = {
     meta: {
+        jobTitle: 'Fullstack Web & Mobile Developer',
         title: 'Gwenael Bihan — Fullstack Web & Mobile Freelance Developer',
         description:
             'Freelance Full-Stack developer with 5 years of experience. I help startups design, build and scale their digital products, with a focus on Sport and MedTech.',
