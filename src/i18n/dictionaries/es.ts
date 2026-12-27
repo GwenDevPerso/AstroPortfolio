@@ -28,8 +28,8 @@ export const es = {
     hero: {
         available: 'Disponible',
         place: 'Francia · remoto',
-        role: 'Rol',
-        roleValue: 'Fullstack Web y Móvil',
+        focus: 'Especialidades',
+        focusValue: 'Deporte y MedTech',
         mode: 'Modalidad',
         modeValue: 'Freelance',
         uptime: 'Experiencia',
