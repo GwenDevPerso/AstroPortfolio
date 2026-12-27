@@ -21,6 +21,8 @@ export function localizeProject({ id, data }: ProjectEntry, lang: Locale) {
         technologies: data.technologies,
         link: data.link,
         name: data.name[lang],
+        seoTitle: data.seoTitle[lang],
+        seoDescription: data.seoDescription[lang],
         role: data.role[lang],
         company: data.company[lang],
         description: data.description[lang],

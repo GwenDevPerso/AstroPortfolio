@@ -15,6 +15,8 @@ const projects = defineCollection({
         technologies: z.array(z.string()),
         link: z.url().optional(),
         name: localized,
+        seoTitle: localized,
+        seoDescription: localized,
         role: localized,
         company: localized,
         description: localized,

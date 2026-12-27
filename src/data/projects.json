@@ -5,18 +5,22 @@
         "startDate": "2026-11-01",
         "endDate": "2026-11-30",
         "location": "Remote",
-        "technologies": [
-            "Astro",
-            "Cal.com",
-            "Cloudflare",
-            "SEO",
-            "i18n"
-        ],
+        "technologies": ["Astro", "Cal.com", "Cloudflare", "SEO", "i18n"],
         "link": "https://ohlala-idioma.com/",
         "name": {
             "fr": "Ohlala idioma!",
             "en": "Ohlala idioma!",
             "es": "Ohlala idioma!"
+        },
+        "seoTitle": {
+            "fr": "Ohlala idioma!: site vitrine d'une professeure de français",
+            "en": "Ohlala idioma!: French teacher's website",
+            "es": "Ohlala idioma!: web de una profesora de francés"
+        },
+        "seoDescription": {
+            "fr": "Création du site trilingue d'une professeure de français : design, logo, réservation en ligne avec Cal.com et optimisation SEO, développé avec Astro.",
+            "en": "Trilingual website for a French teacher: design, logo, online booking with Cal.com and SEO optimization, developed with Astro.",
+            "es": "Sitio trilingüe de una profesora de francés: diseño, logo, reservas online con Cal.com y optimización SEO, desarrollado con Astro."
         },
         "role": {
             "fr": "Développeur Fullstack Freelance",
@@ -60,6 +64,16 @@
             "en": "Smartbiotic",
             "es": "Smartbiotic"
         },
+        "seoTitle": {
+            "fr": "Smartbiotic: application médicale recherche bactériologique",
+            "en": "Smartbiotic: medical app for bacteriology research",
+            "es": "Smartbiotic: app médica de investigación bacteriológica"
+        },
+        "seoDescription": {
+            "fr": "Développement front-end et back-end de Smartbiotic avec React et FastAPI : graphiques Plotly, authentification SSO, tests E2E et intégration continue.",
+            "en": "Front-end and back-end development of Smartbiotic with React and FastAPI: Plotly charts, SSO authentication, E2E tests and continuous integration.",
+            "es": "Desarrollo front-end y back-end de Smartbiotic con React y FastAPI: gráficos Plotly, autenticación SSO, pruebas E2E e integración continua."
+        },
         "role": {
             "fr": "Développeur Fullstack Freelance",
             "en": "Fullstack Developer Freelance",
@@ -82,14 +96,21 @@
         "startDate": "2025-06-30",
         "endDate": null,
         "location": "Bordeaux",
-        "technologies": [
-            "React Native",
-            "Supabase"
-        ],
+        "technologies": ["React Native", "Supabase"],
         "name": {
             "fr": "My jam",
             "en": "My jam",
             "es": "My jam"
+        },
+        "seoTitle": {
+            "fr": "My jam: application mobile musicale",
+            "en": "My jam: mobile music app",
+            "es": "My jam: aplicación móvil musical"
+        },
+        "seoDescription": {
+            "fr": "Application mobile pour organiser des jams entre musiciens : carte, inscriptions et profils. Projet personnel développé avec React Native et Supabase.",
+            "en": "Mobile app to organize jams between musicians: map, sign-ups and profiles. Personal project developed with React Native and Supabase.",
+            "es": "Aplicación móvil para organizar jams entre músicos: mapa, inscripciones y perfiles. Proyecto personal desarrollado con React Native y Supabase."
         },
         "role": {
             "fr": "Développeur Fullstack",
@@ -113,16 +134,21 @@
         "startDate": "2025-03-01",
         "endDate": "2025-06-30",
         "location": "Bordeaux",
-        "technologies": [
-            "Nextjs",
-            "Nodejs",
-            "OpenAI Playground",
-            "Web3"
-        ],
+        "technologies": ["Nextjs", "Nodejs", "OpenAI Playground", "Web3"],
         "name": {
             "fr": "Agent IA Web 3",
             "en": "Web3 AI Agent",
             "es": "Agente IA Web3"
+        },
+        "seoTitle": {
+            "fr": "Agent IA Web3",
+            "en": "Web3 AI Agent",
+            "es": "Agente IA Web3"
+        },
+        "seoDescription": {
+            "fr": "Création d'un agent IA qui réalise des tâches sur le Web3 : interface Next.js, back-end Node.js, OpenAI et transactions blockchain avec ethers.js.",
+            "en": "An AI agent that carries out tasks on Web3: Next.js interface, Node.js back end, OpenAI and blockchain transactions with ethers.js.",
+            "es": "Agente de IA que realiza tareas en la Web3: interfaz Next.js, back-end Node.js, OpenAI y transacciones blockchain con ethers.js."
         },
         "role": {
             "fr": "Développeur Fullstack",
@@ -146,19 +172,22 @@
         "startDate": "2024-01-01",
         "endDate": "2025-09-30",
         "location": "Bordeaux",
-        "technologies": [
-            "Angular",
-            "NGRX",
-            "Nestjs",
-            "MongoDB",
-            "GraphQl",
-            "Jenkins"
-        ],
+        "technologies": ["Angular", "NGRX", "Nestjs", "MongoDB", "GraphQl", "Jenkins"],
         "link": "https://www.piano.io/product/analytics",
         "name": {
             "fr": "Suite PIANO Analytics",
             "en": "PIANO Analytics Suite",
             "es": "Suite PIANO Analytics"
+        },
+        "seoTitle": {
+            "fr": "PIANO Analytics: suite d'applications analytics",
+            "en": "PIANO Analytics: analytics application suite",
+            "es": "PIANO Analytics: suite de aplicaciones analytics"
+        },
+        "seoDescription": {
+            "fr": "Développement fullstack de la suite d'analyse de données PIANO Analytics : Angular, NgRx, NestJS, MongoDB, tests unitaires et intégration continue.",
+            "en": "Fullstack development of the PIANO Analytics data analysis suite: Angular, NgRx, NestJS, MongoDB, unit tests and continuous integration.",
+            "es": "Desarrollo fullstack de la suite de análisis de datos PIANO Analytics: Angular, NgRx, NestJS, MongoDB, tests unitarios e integración continua."
         },
         "role": {
             "fr": "Développeur Fullstack",
@@ -182,17 +211,22 @@
         "startDate": "2023-07-01",
         "endDate": "2023-09-28",
         "location": "Rennes",
-        "technologies": [
-            "Angular",
-            "Ionic",
-            "Nodejs",
-            "MySql"
-        ],
+        "technologies": ["Angular", "Ionic", "Nodejs", "MySql"],
         "link": "https://www.linkedin.com/company/a-go-motion/?originalSubdomain=fr",
         "name": {
             "fr": "Dashboard A-gO",
             "en": "A-gO Dashboard",
             "es": "Dashboard A-gO"
+        },
+        "seoTitle": {
+            "fr": "A-gO: dashboard d'analyse vidéo par IA",
+            "en": "A-gO: AI video analysis dashboard",
+            "es": "A-gO: dashboard de análisis de vídeo con IA"
+        },
+        "seoDescription": {
+            "fr": "Application web qui affiche en graphiques des vidéos analysées par IA. Développement Angular et Node.js en freelance, avec infrastructure AWS.",
+            "en": "Web application that turns AI-analyzed videos into charts. Freelance Angular and Node.js development, with AWS infrastructure.",
+            "es": "Aplicación web que muestra en gráficos vídeos analizados por IA. Desarrollo freelance con Angular y Node.js, con infraestructura AWS."
         },
         "role": {
             "fr": "Développeur Fullstack Freelance",
@@ -216,17 +250,22 @@
         "startDate": "2022-09-05",
         "endDate": "2023-07-28",
         "location": "Rennes",
-        "technologies": [
-            "Angular",
-            "Ionic",
-            "Nodejs",
-            "MySql"
-        ],
+        "technologies": ["Angular", "Ionic", "Nodejs", "MySql"],
         "link": "https://smartlife-coaching.com/",
         "name": {
             "fr": "Application Smartlife Coaching",
             "en": "Smartlife Coaching App",
             "es": "Aplicación Smartlife Coaching"
+        },
+        "seoTitle": {
+            "fr": "Smartlife Coaching: application sport et nutrition",
+            "en": "Smartlife Coaching: fitness and nutrition app",
+            "es": "Smartlife Coaching: app de deporte y nutrición"
+        },
+        "seoDescription": {
+            "fr": "Application de coaching sportif et nutritionnel : programmes, recettes, statistiques, chat et back-office pour les coachs. Angular, Ionic et Node.js.",
+            "en": "Fitness and nutrition coaching app: programs, recipes, statistics, chat and a back office for coaches. Angular, Ionic and Node.js.",
+            "es": "Aplicación de coaching deportivo y nutricional: programas, recetas, estadísticas, chat y back-office para coaches. Angular, Ionic y Node.js."
         },
         "role": {
             "fr": "Alternance développeur Fullstack",
@@ -250,15 +289,22 @@
         "startDate": "2022-07-04",
         "endDate": "2022-09-06",
         "location": "Rennes",
-        "technologies": [
-            "Javascript",
-            "Strapi"
-        ],
+        "technologies": ["Javascript", "Strapi"],
         "link": "https://www.dorval-am.com/",
         "name": {
             "fr": "Dorval",
             "en": "Dorval",
             "es": "Dorval"
+        },
+        "seoTitle": {
+            "fr": "Dorval: migration de Drupal vers Strapi",
+            "en": "Dorval: Drupal to Strapi migration",
+            "es": "Dorval: migración de Drupal a Strapi"
+        },
+        "seoDescription": {
+            "fr": "Refonte du site de Dorval : extraction des données de Drupal, traitement en JavaScript et intégration dans des composants Strapi.",
+            "en": "Redesign of the Dorval website: data extraction from Drupal, processing in JavaScript and integration into Strapi components.",
+            "es": "Rediseño del sitio de Dorval: extracción de datos de Drupal, tratamiento en JavaScript e integración en componentes Strapi."
         },
         "role": {
             "fr": "Alternance développeur Fullstack",
@@ -282,17 +328,22 @@
         "startDate": "2022-04-04",
         "endDate": "2022-07-04",
         "location": "Rennes",
-        "technologies": [
-            "React",
-            "Redux",
-            "TypeScript",
-            "Forestry"
-        ],
+        "technologies": ["React", "Redux", "TypeScript", "Forestry"],
         "link": "https://www.fruggr.io/fr/",
         "name": {
             "fr": "Site Fruggr.io",
             "en": "Fruggr.io Website",
             "es": "Sitio Fruggr.io"
+        },
+        "seoTitle": {
+            "fr": "Fruggr.io: refonte site vitrine et SEO",
+            "en": "Fruggr.io: website redesign and SEO",
+            "es": "Fruggr.io: rediseño del sitio web y SEO"
+        },
+        "seoDescription": {
+            "fr": "Refonte du site Fruggr.io avec un designer et une chargée de communication : React, TypeScript, performances et bonnes pratiques SEO.",
+            "en": "Redesign of the Fruggr.io website with a designer and a communications officer: React, TypeScript, performance and SEO best practices.",
+            "es": "Rediseño del sitio Fruggr.io con un diseñador y una responsable de comunicación: React, TypeScript, rendimiento y buenas prácticas SEO."
         },
         "role": {
             "fr": "Alternance développeur Fullstack",
@@ -316,18 +367,22 @@
         "startDate": "2021-09-06",
         "endDate": "2022-03-14",
         "location": "Rennes",
-        "technologies": [
-            "Vue",
-            "TS",
-            "Node",
-            "TypeOrm",
-            "GraphQl"
-        ],
+        "technologies": ["Vue", "TS", "Node", "TypeOrm", "GraphQl"],
         "link": "https://www.casden.fr/",
         "name": {
             "fr": "CASDEN",
             "en": "CASDEN",
             "es": "CASDEN"
+        },
+        "seoTitle": {
+            "fr": "CASDEN: dashboard application bancaire",
+            "en": "CASDEN: banking application dashboard",
+            "es": "CASDEN: dashboard de aplicación bancaria"
+        },
+        "seoDescription": {
+            "fr": "Dashboard de suivi des actions de terrain entre la CASDEN et la Banque Populaire : filtres, formulaires et migrations avec Vue.js, Node.js et GraphQL.",
+            "en": "Dashboard to track field actions between CASDEN and Banque Populaire: filters, forms and migrations with Vue.js, Node.js and GraphQL.",
+            "es": "Dashboard de seguimiento de acciones de campo entre CASDEN y Banque Populaire: filtros, formularios y migraciones con Vue.js, Node.js y GraphQL."
         },
         "role": {
             "fr": "Alternance développeur Fullstack",
@@ -351,14 +406,21 @@
         "startDate": "2021-09-06",
         "endDate": "2022-08-31",
         "location": "Rennes",
-        "technologies": [
-            "Unity",
-            "C#"
-        ],
+        "technologies": ["Unity", "C#"],
         "name": {
             "fr": "DrumVr",
             "en": "DrumVr",
             "es": "DrumVr"
+        },
+        "seoTitle": {
+            "fr": "DrumVr: jeu de batterie en VR",
+            "en": "DrumVr: VR drumming game",
+            "es": "DrumVr: juego de batería en VR"
+        },
+        "seoDescription": {
+            "fr": "Jeu de batterie en réalité virtuelle inspiré de Guitar Hero : studio 3D et menus réalisés avec Unity et C#, testé sur Oculus. Projet Epitech.",
+            "en": "Virtual reality drumming game inspired by Guitar Hero: 3D studio and menus built with Unity and C#, tested on Oculus. Epitech project.",
+            "es": "Juego de batería en realidad virtual inspirado en Guitar Hero: estudio 3D y menús creados con Unity y C#, probado en Oculus. Proyecto Epitech."
         },
         "role": {
             "fr": "Projet école",
@@ -382,17 +444,22 @@
         "startDate": "2020-03-16",
         "endDate": "2020-08-31",
         "location": "Rennes",
-        "technologies": [
-            "React",
-            "Redux",
-            "Nodejs",
-            "MySql"
-        ],
+        "technologies": ["React", "Redux", "Nodejs", "MySql"],
         "link": "https://www.hoppen.care/nos-solutions/",
         "name": {
             "fr": "MyPatientCare",
             "en": "MyPatientCare",
             "es": "MyPatientCare"
+        },
+        "seoTitle": {
+            "fr": "MyPatientCare: application médicale suivi de patients",
+            "en": "MyPatientCare: medical patient monitoring app",
+            "es": "MyPatientCare: app médica de seguimiento de pacientes"
+        },
+        "seoDescription": {
+            "fr": "Application de suivi de patients dans les hôpitaux, développée chez Hoppen : fonctionnalités front-end et back-end avec React, Redux et Node.js.",
+            "en": "Patient monitoring application for hospitals, developed at Hoppen: front-end and back-end features with React, Redux and Node.js.",
+            "es": "Aplicación de seguimiento de pacientes en hospitales, desarrollada en Hoppen: funciones front-end y back-end con React, Redux y Node.js."
         },
         "role": {
             "fr": "Alternance développeur Fullstack",
@@ -416,17 +483,22 @@
         "startDate": "2020-02-03",
         "endDate": "2020-08-31",
         "location": "Rennes",
-        "technologies": [
-            "React",
-            "Redux",
-            "Nodejs",
-            "MySql"
-        ],
+        "technologies": ["React", "Redux", "Nodejs", "MySql"],
         "link": "https://www.hoppen.care/nos-solutions/",
         "name": {
             "fr": "MyHoppenVision",
             "en": "MyHoppenVision",
             "es": "MyHoppenVision"
+        },
+        "seoTitle": {
+            "fr": "MyHoppenVision: visioconférence en EHPAD",
+            "en": "MyHoppenVision: care home video calls",
+            "es": "MyHoppenVision: videollamadas en residencias"
+        },
+        "seoDescription": {
+            "fr": "Application de visioconférence pour les EHPAD, pour garder le lien entre résidents et familles. Développée chez Hoppen avec React, Redux et Node.js.",
+            "en": "Video calling app for care homes, to keep residents and their families connected. Developed at Hoppen with React, Redux and Node.js.",
+            "es": "Videollamadas para residencias de mayores, para mantener el vínculo con las familias. Desarrollada en Hoppen con React, Redux y Node.js."
         },
         "role": {
             "fr": "Alternance développeur Fullstack",
@@ -450,15 +522,21 @@
         "startDate": "2018-08-01",
         "endDate": "2018-12-21",
         "location": "Vannes",
-        "technologies": [
-            "Java",
-            "Spring",
-            "MySql"
-        ],
+        "technologies": ["Java", "Spring", "MySql"],
         "name": {
             "fr": "CATS",
             "en": "CATS",
             "es": "CATS"
+        },
+        "seoTitle": {
+            "fr": "CATS: suivi d'anomalies bancaires",
+            "en": "CATS: bank anomaly tracking",
+            "es": "CATS: seguimiento de anomalías bancarias"
+        },
+        "seoDescription": {
+            "fr": "Stage au Crédit Agricole : application Java et Spring de suivi des anomalies sur les cartes de crédit utilisant Xpay.",
+            "en": "Internship at Crédit Agricole: Java and Spring application to track anomalies on credit cards that use Xpay.",
+            "es": "Prácticas en Crédit Agricole: aplicación Java y Spring para el seguimiento de anomalías en tarjetas de crédito que usan Xpay."
         },
         "role": {
             "fr": "Stage développeur Java",

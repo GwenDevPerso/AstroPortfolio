@@ -44,8 +44,8 @@ const breadcrumb = {
 <BaseLayout
     lang={lang}
     path={`project/${project.id}`}
-    title={`${project.name} — Gwenael Bihan`}
-    description={`${project.role} · ${project.company} · ${period}`}
+    title={project.seoTitle}
+    description={project.seoDescription}
     schema={[breadcrumb]}
 >
     <article class="container project">
