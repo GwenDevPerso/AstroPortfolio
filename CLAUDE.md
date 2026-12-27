@@ -16,6 +16,8 @@ npm run preview    # serve the built dist/
 npx astro check    # type-check .astro/.ts files (tsconfig extends astro/tsconfigs/strict)
 ```
 
+Git workflow: no branches. Commit directly on `main`; never create a feature branch.
+
 Deployment: pushing to `main` triggers `.github/workflows/deploy.yml`, which builds with `withastro/action` (Node 22) and publishes to GitHub Pages. The custom domain comes from `public/CNAME`; the canonical `site` (used for canonical/hreflang URLs and the sitemap) is set in `astro.config.mjs` — keep the two in sync when changing domains.
 
 ## Architecture
