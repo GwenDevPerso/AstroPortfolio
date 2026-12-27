@@ -81,6 +81,11 @@ const jsonLd = JSON.stringify(structuredData).replaceAll('<', '\\u003c');
         <meta property="og:title" content={pageTitle} />
         <meta property="og:description" content={pageDescription} />
         <meta property="og:url" content={canonical} />
+        <meta property="og:image" content={new URL('/og.png', Astro.site).href} />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content={`${profile.name} — ${t.meta.jobTitle}`} />
+        <meta name="twitter:card" content="summary_large_image" />
         <meta property="og:locale" content={ogLocales[lang]} />
         {locales.filter((l) => l !== lang).map((l) => <meta property="og:locale:alternate" content={ogLocales[l]} />)}
 
