@@ -3,10 +3,10 @@ import type { Locale } from '../i18n';
 
 export type ProjectEntry = CollectionEntry<'projects'>;
 
-/** Projects sorted as in the data file (most recent first). */
+/** Projects sorted by descending `order` (1 = oldest, shown last). */
 export async function getProjects(): Promise<ProjectEntry[]> {
     const projects = await getCollection('projects');
-    return projects.sort((a, b) => a.data.order - b.data.order);
+    return projects.sort((a, b) => b.data.order - a.data.order);
 }
 
 export type LocalizedProject = ReturnType<typeof localizeProject>;
@@ -14,6 +14,7 @@ export type LocalizedProject = ReturnType<typeof localizeProject>;
 export function localizeProject({ id, data }: ProjectEntry, lang: Locale) {
     return {
         id,
+        order: data.order,
         startDate: data.startDate,
         endDate: data.endDate,
         location: data.location,

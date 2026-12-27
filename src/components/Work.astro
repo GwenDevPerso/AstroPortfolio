@@ -17,12 +17,12 @@ const items = projects.map((entry) => localizeProject(entry, lang));
 
 <section id="work" class="container section" aria-labelledby="work-title">
     <SectionLabel index={3} title={t.work.label} meta={t.work.meta(projects.length, from, to)} id="work-title" />
-    <ol class="list">
-        {items.map((project, i) => (
+    <ol class="list" reversed>
+        {items.map((project) => (
             <li data-reveal>
                 <a href={localizedPath(lang, `project/${project.id}`)} class="row">
                     <span class="title">
-                        <span class="index">{pad(i + 1)}</span>
+                        <span class="index">{pad(project.order)}</span>
                         <h3 class="name">{project.name}</h3>
                         <span class="meta">
                             {formatPeriod(project.startDate, project.endDate, t.work.inProgress)} · {project.role}
