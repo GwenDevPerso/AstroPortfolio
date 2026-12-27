@@ -1,11 +1,12 @@
 ---
-import { useTranslations, type Locale } from '../i18n';
+import { localizedPath, useTranslations, type Locale } from '../i18n';
 
 interface Props {
     lang: Locale;
 }
 
-const t = useTranslations(Astro.props.lang);
+const { lang } = Astro.props;
+const t = useTranslations(lang);
 const year = new Date().getFullYear();
 ---
 
@@ -13,6 +14,7 @@ const year = new Date().getFullYear();
     <div class="container bar">
         <span>{t.footer.rights.replace('{year}', String(year))}</span>
         <span aria-hidden="true"><span data-spinner>⠋</span>&nbsp; <span data-clock>--:--:--</span></span>
+        <a href={localizedPath(lang, 'legal')}>{t.legal.title}</a>
         <span>GB.DEV / v0.02</span>
     </div>
 </footer>

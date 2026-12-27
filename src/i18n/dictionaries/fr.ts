@@ -138,6 +138,27 @@ export const fr = {
     footer: {
         rights: '© {year} Gwenael Bihan',
     },
+    legal: {
+        title: 'Mentions légales',
+        description: "Mentions légales du site gwenaelbihan.fr : éditeur, hébergeur, données personnelles et propriété intellectuelle.",
+        back: "← retour à l'accueil",
+        publisher: 'Éditeur du site',
+        name: 'Nom',
+        email: 'E-mail',
+        director: 'Directeur de la publication',
+        host: 'Hébergeur',
+        privacy: 'Données personnelles',
+        privacyText: [
+            "Ce site n'utilise ni cookie, ni outil de mesure d'audience, ni formulaire.",
+            "L'hébergeur, GitHub, enregistre l'adresse IP des visiteurs pour des raisons de sécurité.",
+            "Si vous m'écrivez par e-mail, vos données servent uniquement à vous répondre. Vous pouvez demander à y accéder, à les rectifier ou à les supprimer en m'écrivant à l'adresse ci-dessus, et introduire une réclamation auprès de la CNIL (cnil.fr).",
+        ],
+        property: 'Propriété intellectuelle',
+        propertyText: [
+            "Sauf mention contraire, les textes, les images et le code de ce site appartiennent à Gwenael Bihan. Toute reproduction sans autorisation est interdite.",
+            'Les noms et marques des entreprises citées appartiennent à leurs propriétaires respectifs.',
+        ],
+    },
     notFound: {
         title: 'Page introuvable',
         text: "Cette page n'existe pas ou a été déplacée.",

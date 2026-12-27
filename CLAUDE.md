@@ -32,7 +32,7 @@ Deployment: pushing to `main` triggers `.github/workflows/deploy.yml`, which bui
 
 - `src/data/projects.json` is a single list loaded as the `projects` content collection (`src/content.config.ts`, `file()` loader + Zod schema). Shared fields (`startDate`, `endDate` — `null` means in progress — `location`, `technologies`, `link`) appear once; text fields (`name`, `role`, `company`, `description`) are `{ fr, en, es }` objects. `id` (a string) is the URL slug `/project/<id>/`; `order` is the displayed project number (1 = oldest); the list is shown in descending order, so a new project takes the highest number + 1. Adding a project = one entry with all three languages.
 - Use `getProjects()` / `localizeProject()` from `src/lib/projects.ts` rather than `getCollection` directly. Counts shown on the site (projects, year range, skills) are derived from data, not hardcoded.
-- Skills: `src/data/skills.ts`. Timeline periods: `src/data/timeline.ts` (localized inline). Profile constants (external links, years of experience): `src/data/profile.ts`.
+- Skills: `src/data/skills.ts`. Timeline periods: `src/data/timeline.ts` (localized inline). Profile constants (external links, years of experience, email): `src/data/profile.ts`.
 - The portrait is `src/assets/me.jpg`, rendered through `astro:assets` `<Image>` as a small avatar next to the name in the hero.
 - The hero visual is the `<review-loop>` web component in `public/review-loop.js` (plain JS, loaded inline from `Hero.astro`): a bald, mustached head drawn in green code glyphs on a canvas, ponytail.dev style. It pauses off-screen and shows a still frame under `prefers-reduced-motion`.
 

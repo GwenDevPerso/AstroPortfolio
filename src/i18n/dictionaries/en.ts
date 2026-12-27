@@ -138,6 +138,27 @@ export const en = {
     footer: {
         rights: '© {year} Gwenael Bihan',
     },
+    legal: {
+        title: 'Legal notice',
+        description: 'Legal notice for gwenaelbihan.fr: publisher, hosting provider, personal data and intellectual property.',
+        back: '← back to home',
+        publisher: 'Site publisher',
+        name: 'Name',
+        email: 'Email',
+        director: 'Publication director',
+        host: 'Hosting provider',
+        privacy: 'Personal data',
+        privacyText: [
+            'This site uses no cookies, no analytics and no forms.',
+            "The hosting provider, GitHub, logs visitors' IP addresses for security purposes.",
+            'If you email me, your data is only used to reply to you. You can ask to access, correct or delete it by writing to the address above, and lodge a complaint with the CNIL, the French data protection authority (cnil.fr).',
+        ],
+        property: 'Intellectual property',
+        propertyText: [
+            'Unless stated otherwise, the texts, images and code of this site belong to Gwenael Bihan. Reproduction without permission is prohibited.',
+            'The names and trademarks of the companies mentioned belong to their respective owners.',
+        ],
+    },
     notFound: {
         title: 'Page not found',
         text: "This page doesn't exist or has been moved.",

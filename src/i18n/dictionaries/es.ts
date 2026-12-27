@@ -138,6 +138,27 @@ export const es = {
     footer: {
         rights: '© {year} Gwenael Bihan',
     },
+    legal: {
+        title: 'Aviso legal',
+        description: 'Aviso legal del sitio gwenaelbihan.fr: editor, proveedor de alojamiento, datos personales y propiedad intelectual.',
+        back: '← volver al inicio',
+        publisher: 'Editor del sitio',
+        name: 'Nombre',
+        email: 'Correo electrónico',
+        director: 'Director de la publicación',
+        host: 'Proveedor de alojamiento',
+        privacy: 'Datos personales',
+        privacyText: [
+            'Este sitio no utiliza cookies, herramientas de medición de audiencia ni formularios.',
+            'El proveedor de alojamiento, GitHub, registra la dirección IP de los visitantes por motivos de seguridad.',
+            'Si me escribes por correo electrónico, tus datos se utilizan únicamente para responderte. Puedes solicitar acceder a ellos, rectificarlos o eliminarlos escribiendo a la dirección indicada arriba, y presentar una reclamación ante la CNIL, la autoridad francesa de protección de datos (cnil.fr).',
+        ],
+        property: 'Propiedad intelectual',
+        propertyText: [
+            'Salvo indicación contraria, los textos, las imágenes y el código de este sitio pertenecen a Gwenael Bihan. Se prohíbe su reproducción sin autorización.',
+            'Los nombres y las marcas de las empresas citadas pertenecen a sus respectivos propietarios.',
+        ],
+    },
     notFound: {
         title: 'Página no encontrada',
         text: 'Esta página no existe o ha sido movida.',

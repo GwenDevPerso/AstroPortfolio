@@ -1,0 +1,114 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { profile } from '../../data/profile';
+import { localeStaticPaths, localizedPath, useTranslations, type Locale } from '../../i18n';
+
+export const getStaticPaths = localeStaticPaths;
+
+interface Props {
+    lang: Locale;
+}
+
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+---
+
+<BaseLayout lang={lang} path="legal" title={`${t.legal.title} — ${profile.name}`} description={t.legal.description}>
+    <article class="container legal">
+        <a href={localizedPath(lang)} class="back">{t.legal.back}</a>
+        <h1>{t.legal.title}</h1>
+
+        <section>
+            <h2>{t.legal.publisher}</h2>
+            <dl>
+                <div>
+                    <dt>{t.legal.name}</dt>
+                    <dd>{profile.name}</dd>
+                </div>
+                <div>
+                    <dt>{t.legal.director}</dt>
+                    <dd>{profile.name}</dd>
+                </div>
+                <div>
+                    <dt>{t.legal.email}</dt>
+                    <dd><a href={`mailto:${profile.email}`}>{profile.email}</a></dd>
+                </div>
+            </dl>
+        </section>
+        <section>
+            <h2>{t.legal.host}</h2>
+            <p>GitHub, Inc.<br />88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA<br />+1 877 448 4820</p>
+        </section>
+        <section>
+            <h2>{t.legal.privacy}</h2>
+            {t.legal.privacyText.map((text) => <p>{text}</p>)}
+        </section>
+        <section>
+            <h2>{t.legal.property}</h2>
+            {t.legal.propertyText.map((text) => <p>{text}</p>)}
+        </section>
+    </article>
+</BaseLayout>
+
+<style>
+    .legal {
+        padding-block: 48px 100px;
+    }
+
+    .back {
+        font-family: var(--mono);
+        font-size: 12px;
+        color: var(--muted);
+    }
+
+    .back:hover {
+        color: var(--accent);
+    }
+
+    h1 {
+        margin: 56px 0 0;
+        font-size: clamp(36px, 7vw, 104px);
+        line-height: 0.92;
+        letter-spacing: -0.055em;
+        font-weight: 600;
+    }
+
+    section {
+        max-width: 68ch;
+        margin-top: 48px;
+        line-height: 1.65;
+        color: var(--fg-soft);
+    }
+
+    h2,
+    dt {
+        margin: 0;
+        font-family: var(--mono);
+        font-size: 12px;
+        font-weight: 400;
+        color: var(--muted);
+    }
+
+    h2 {
+        color: var(--accent);
+    }
+
+    p {
+        margin: 14px 0 0;
+    }
+
+    dl {
+        display: grid;
+        gap: 14px;
+        margin: 14px 0 0;
+    }
+
+    dd {
+        margin: 0;
+        overflow-wrap: anywhere;
+    }
+
+    dd a {
+        text-decoration: underline;
+    }
+</style>
