@@ -5,7 +5,7 @@ export const es = {
         jobTitle: 'Desarrollador Fullstack Web y Móvil',
         title: 'Gwenael Bihan — Desarrollador Fullstack Web y Móvil Freelance',
         description:
-            'Desarrollador Full-Stack freelance con 5 años de experiencia. Ayudo a las startups a diseñar, desarrollar y hacer crecer sus productos digitales, especialmente en los sectores Deporte y MedTech.',
+            'Desarrollador Full-Stack freelance, 5 años de experiencia. Ayudo a startups a crear y hacer crecer sus productos web y móviles: Deporte, MedTech.',
     },
     nav: {
         label: 'Navegación principal',
